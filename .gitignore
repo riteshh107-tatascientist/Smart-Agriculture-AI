@@ -1,0 +1,21 @@
+# 🔐 Secrets (VERY IMPORTANT)
+.streamlit/secrets.toml
+
+# 🐍 Python cache
+__pycache__/
+*.pyc
+
+# 📦 Virtual environment
+venv/
+env/
+
+# 📊 Large files (optional)
+*.csv
+*.pkl
+
+# 🖥 System files
+.DS_Store
+Thumbs.db
+
+# 🔑 Environment variables
+.env
