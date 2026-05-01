@@ -6,7 +6,7 @@ from utils.music import play_music
 
 apply_ui()
 play_music()
-df = pd.read_csv(r"D:\Agriculture_price_prediction_AI\cleaned_crop_data.csv")
+df = pd.read_csv("cleaned_crop_data.csv")
 
 X = df[['STATE','Commodity','Market_Name','day','month','year','Min_Price','Max_Price']]
 y = df['Modal_Price']
